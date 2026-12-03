@@ -22,3 +22,18 @@ PHP · JavaScript · HTML · CSS · WordPress · WooCommerce
 ## Source Code
 
 This repository presents the project for portfolio purposes. The production source code is maintained in a separate private repository.
+
+
+## Screenshots
+
+### Product Customizer
+
+Custom apparel options with size and color selection, print locations, artwork uploads, and an estimated total.
+
+![Product customizer](shop.png)
+
+### Website Project Estimator
+
+A website estimate form with project types, page counts, and optional features.
+
+![Website project estimator](Website%20Estimate.png)
